@@ -1,0 +1,14 @@
+{
+  "name": "dayz-status-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord que muestra jugadores online de un servidor DayZ en su estado",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "gamedig": "^4.3.0",
+    "dotenv": "^16.4.5"
+  }
+}
